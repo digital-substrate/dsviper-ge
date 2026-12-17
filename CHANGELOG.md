@@ -29,7 +29,11 @@ runtime version (declared as a dependency in `requirements.txt`).
   from the 1.2 code.
 
 ### Fixed
-
+- **The commit-program and documents views no longer stall on a large commit or concept**
+  (dsviper-components). The commit-program view built one row per opcode, and the key list one
+  row per key, named by a database read, at every concept change, navigation and state change.
+  Both views, and the key-selection dialog, now read a table model that formats only the rows on
+  screen.
 - **The commits view enables Delete on a head again**: it compared the method `commit_id`
   with the head ids instead of calling it, so the button never enabled (dsviper-components).
 
