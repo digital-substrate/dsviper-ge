@@ -11,8 +11,8 @@ runtime version (declared as a dependency in `requirements.txt`).
 ## [Unreleased]
 
 ### Changed
-- Requires `dsviper >= 1.2.30`: the release this application was checked against, the one whose
-  sets of ids are `ValueSet`s.
+- Requires `dsviper >= 1.2.34`, which loads a commit faster. The generated code and the
+  commit-program view already needed 1.2.31.
 - The typed infrastructure is generated from the Graph Editor model as `kibo.toml`
   declares, by kibo-project (kibo 2.0.0, kibo-template-viper 2.0.0): the package `gei`, with the types in `gei.graph` and one scope per
   attachment in `gei.graph.attachments` (`attachments.Graph.topology.union_vertex_keys`).
